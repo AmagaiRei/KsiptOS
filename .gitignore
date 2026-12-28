@@ -1,0 +1,12 @@
+# Файлы сборки Debian Live
+/*.iso
+/cache/
+/.build/
+/chroot/
+/binary/
+/binary.modified_timestamps
+/chroot.files
+/chroot.packages.*
+/live-image-*.contents
+/live-image-*.files
+/live-image-*.packages
